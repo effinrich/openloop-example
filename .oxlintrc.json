@@ -10,7 +10,7 @@
   ],
   "options": {
     "typeAware": true,
-    "typeCheck": false
+    "typeCheck": true
   },
   "categories": {
     "correctness": "error"

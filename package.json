@@ -2,11 +2,24 @@
   "name": "openloop-example",
   "version": "0.0.0",
   "private": true,
+  "dependencies": {
+    "@module-federation/runtime": "^2.4.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
   "devDependencies": {
+    "@module-federation/vite": "^1.15.5",
     "@nx/oxlint": "^24.2.1",
+    "@nx/react": "^24.2.1",
+    "@nx/vite": "24.2.1",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.0.2",
     "nx": "24.2.1",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.75.0",
-    "oxlint-tsgolint": "^7.1.2000"
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "~6.0.3",
+    "vite": "^8.0.13"
   }
 }
