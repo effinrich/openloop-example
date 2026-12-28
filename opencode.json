@@ -1,0 +1,6 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    "github:nrwl/nx-ai-agents-config#main::path:plugins/nx"
+  ]
+}
