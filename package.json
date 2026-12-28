@@ -10,8 +10,10 @@
   "devDependencies": {
     "@module-federation/vite": "^1.15.5",
     "@nx/oxlint": "^24.2.1",
+    "@nx/playwright": "^24.2.1",
     "@nx/react": "^24.2.1",
     "@nx/vite": "24.2.1",
+    "@playwright/test": "^1.37.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^6.0.2",
